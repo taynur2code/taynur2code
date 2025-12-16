@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Aynur
 
-<!--
-**taynur2code/taynur2code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 University student  
+💻 Frontend Developer  
+🌱 Currently learning Vue.js and JavaScript  
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- HTML, CSS, JavaScript
+- Vue.js
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- 🔗 [Vue Project](https://github.com/taynur2code/vue-project)  
+  Vue.js learning project
+
+- 🔗 [E-commerce](https://github.com/taynur2code/ecommerce)  
+  Simple frontend e-commerce UI
+
+- 🔗 [Portfolio Website](https://taynur2code.github.io)  
+  My personal portfolio hosted on GitHub Pages
+
+## 📫 Contact
+- GitHub: [taynur2code](https://github.com/taynur2code)
+  
