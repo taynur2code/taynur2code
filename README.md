@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aynur
 
-🎓 University student  
+🎓 University student | Economics  
 💻 Frontend Developer  
 🌱 Currently learning Vue.js and JavaScript  
 
@@ -8,6 +8,7 @@
 - HTML, CSS, JavaScript
 - Vue.js
 - Git & GitHub
+- Basic Economic Analysis & Statistics
 
 ## 📌 Projects
 - 🔗 [Vue Project](https://github.com/taynur2code/vue-project)  
@@ -18,6 +19,10 @@
 
 - 🔗 [Portfolio Website](https://taynur2code.github.io)  
   My personal portfolio hosted on GitHub Pages
+
+## 📚 Education
+- B.Sc. in Economics (current)
+- Courses: Microeconomics, Macroeconomics, Econometrics, Data Analysis
 
 ## 📫 Contact
 - GitHub: [taynur2code](https://github.com/taynur2code)
